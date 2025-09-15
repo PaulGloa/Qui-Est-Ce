@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="modele.ClientTest" tests="1" skipped="0" failures="0" errors="0" timestamp="2025-06-20T06:56:05" hostname="u-inf-j-c002-23" time="5.429">
+  <properties/>
+  <testcase name="testGetIp2()" classname="modele.ClientTest" time="5.429"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
